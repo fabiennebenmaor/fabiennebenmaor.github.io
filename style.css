@@ -236,6 +236,7 @@ footer .container { display: flex; flex-wrap: wrap; gap: 6px 24px; }
   50% { box-shadow: 0 6px 18px rgba(58, 155, 205, 0.35), 0 0 0 16px rgba(140, 210, 245, 0); }
 }
 .bouton-grand, .sticky-cta .bouton { animation: respiration 4.5s ease-in-out infinite; }
+.hero-inner > .bouton-grand { animation: apparition 0.9s ease 0.40s forwards, respiration 4.5s ease-in-out 1.3s infinite; }
 
 @media (prefers-reduced-motion: reduce) {
   .nuage, .hero-inner > *, .bouton-grand, .sticky-cta .bouton { animation: none !important; opacity: 1 !important; }
