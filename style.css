@@ -239,4 +239,4 @@ footer .container { display: flex; flex-wrap: wrap; gap: 6px 24px; }
 
 @media (prefers-reduced-motion: reduce) {
   .nuage, .hero-inner > *, .bouton-grand, .sticky-cta .bouton { animation: none !important; opacity: 1 !important; }
-}
+    }
