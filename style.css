@@ -1,0 +1,242 @@
+/* Site cabinet Fabienne Benmaor — bleu ciel, version dynamique */
+:root {
+  --bleu: #3a9bcd;
+  --bleu-fonce: #23779f;
+  --bleu-clair: #e8f6fd;
+  --bleu-bord: #bfe6fa;
+  --encre: #1f2e38;
+  --encre-2: #54656f;
+  --fond: #ffffff;
+  --sable: #f4fafd;
+}
+* { box-sizing: border-box; }
+html { margin: 0; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--encre);
+  background: var(--fond);
+  line-height: 1.65;
+}
+.container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+/* Bandeau collant */
+.bandeau {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(232, 246, 253, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--bleu-bord);
+  padding: 10px 0;
+}
+.bandeau .container { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
+.marque { font-family: Georgia, "Times New Roman", serif; font-size: 20px; color: var(--encre); text-decoration: none; font-weight: bold; line-height: 1.15; }
+.marque span { display: block; font-family: -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 11px; color: var(--encre-2); font-weight: normal; }
+nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: 2px 16px; align-items: center; }
+nav a { color: var(--encre); text-decoration: none; font-size: 15px; padding: 6px 2px; }
+nav a:hover { text-decoration: underline; }
+nav a.actif { font-weight: 700; border-bottom: 2px solid var(--bleu); }
+
+/* Boutons */
+.bouton {
+  display: inline-block;
+  background: linear-gradient(135deg, #45a9d8, #2b84b3);
+  color: #fff !important;
+  text-decoration: none !important;
+  padding: 13px 28px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 16px;
+  box-shadow: 0 6px 18px rgba(58, 155, 205, 0.35);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.bouton:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(58, 155, 205, 0.45); }
+.bouton-nav { padding: 9px 20px; font-size: 15px; }
+.bouton-grand { font-size: 18px; padding: 16px 36px; }
+
+/* Hero immersif */
+.hero {
+  position: relative;
+  background: url("ciel.png") center 35% / cover no-repeat;
+  color: #fff;
+  text-align: center;
+}
+.hero::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(20, 60, 90, 0.28) 0%, rgba(20, 60, 90, 0.42) 100%);
+}
+.hero-inner { position: relative; padding: 96px 20px 110px; }
+.hero h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 42px; line-height: 1.12; margin: 0 0 16px;
+  text-shadow: 0 2px 14px rgba(0, 40, 70, 0.45);
+}
+.hero .accroche {
+  font-size: 18px; max-width: 620px; margin: 0 auto 30px;
+  text-shadow: 0 1px 8px rgba(0, 40, 70, 0.5);
+}
+.hero .etiquettes { margin-top: 26px; }
+.etiquettes { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.etiquette {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--bleu-fonce);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 13px; font-weight: 600;
+}
+.hero .tel { display: block; margin-top: 16px; color: #eaf7ff; font-size: 14px; }
+.hero .tel a { color: #fff; font-weight: 600; }
+
+@media (max-width: 719px) {
+  .hero h1 { font-size: 31px; }
+  .hero .accroche { font-size: 16px; }
+  .hero-inner { padding: 64px 18px 84px; }
+}
+
+/* Vague de séparation */
+.vague { display: block; width: 100%; height: 60px; margin-bottom: -1px; }
+
+/* Sections */
+section { padding: 56px 0; }
+section.alt { background: var(--sable); }
+.kicker { text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; font-weight: 700; color: var(--bleu); margin: 0 0 6px; }
+h2 { font-family: Georgia, "Times New Roman", serif; font-size: 30px; margin: 0 0 18px; line-height: 1.2; }
+h3 { font-size: 18px; margin: 0 0 6px; }
+@media (max-width: 719px) { h2 { font-size: 25px; } section { padding: 42px 0; } }
+
+/* Cartes */
+.carte {
+  background: #fff;
+  border: 1px solid var(--bleu-bord);
+  border-radius: 18px;
+  padding: 22px;
+  margin: 0 0 16px;
+  box-shadow: 0 2px 10px rgba(35, 119, 159, 0.06);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.carte:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(35, 119, 159, 0.12); }
+.carte p { margin: 6px 0 0; color: var(--encre-2); }
+.grille { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 720px) { .grille { grid-template-columns: 1fr 1fr; } }
+
+/* Avant / Après */
+.avant-apres { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 720px) { .avant-apres { grid-template-columns: 1fr 1fr; } }
+.panneau { border-radius: 18px; padding: 24px; }
+.panneau h3 { margin-bottom: 12px; }
+.panneau ul { margin: 0; padding-left: 20px; }
+.panneau li { margin-bottom: 8px; }
+.panneau-avant { background: #f1f4f6; border: 1px solid #dde5ea; color: var(--encre-2); }
+.panneau-apres {
+  background: linear-gradient(160deg, #d3efff 0%, #eaf8ff 100%);
+  border: 1px solid var(--bleu-bord);
+  box-shadow: 0 8px 22px rgba(58, 155, 205, 0.18);
+}
+.panneau-apres h3 { color: var(--bleu-fonce); }
+.fleche-aa { text-align: center; font-size: 26px; color: var(--bleu); margin: 4px 0; }
+@media (min-width: 720px) { .fleche-aa { display: none; } }
+
+/* Avis Google */
+.avis {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 26px;
+  background: #fff; border: 1px solid var(--bleu-bord); border-radius: 18px;
+  padding: 24px 28px; box-shadow: 0 6px 18px rgba(35, 119, 159, 0.1);
+}
+.avis .note { font-family: Georgia, serif; font-size: 46px; font-weight: bold; color: var(--bleu-fonce); line-height: 1; }
+.avis .etoiles { color: #f5a623; font-size: 24px; letter-spacing: 2px; }
+.avis .txt { color: var(--encre-2); margin: 2px 0 0; }
+.avis .lien { margin-left: auto; }
+
+/* FAQ */
+.faq details {
+  background: #fff; border: 1px solid var(--bleu-bord); border-radius: 14px;
+  padding: 0; margin-bottom: 12px; overflow: hidden;
+}
+.faq summary {
+  cursor: pointer; list-style: none; padding: 16px 20px;
+  font-weight: 700; font-size: 16px;
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--bleu); font-size: 22px; font-weight: 700; flex-shrink: 0; }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { margin: 0; padding: 0 20px 18px; color: var(--encre-2); }
+
+/* Divers */
+.phrase-cle {
+  border-left: 4px solid var(--bleu);
+  padding: 6px 0 6px 16px;
+  font-weight: 600;
+  font-size: 18px;
+  margin: 24px 0;
+}
+.liste-coord { list-style: none; padding: 0; margin: 0; }
+.liste-coord li { padding: 10px 0; border-bottom: 1px solid #e6f2f9; }
+.liste-coord li:last-child { border-bottom: none; }
+.liste-coord .lbl { display: block; font-size: 13px; color: var(--encre-2); }
+.centre { text-align: center; }
+.petit { font-size: 13px; color: var(--encre-2); }
+a { color: var(--bleu-fonce); }
+.page-hero { background: linear-gradient(160deg, #cfeeff 0%, #eef9ff 100%); padding: 44px 0; }
+.page-hero h1 { font-family: Georgia, serif; font-size: 34px; margin: 0 0 8px; }
+.page-hero p { margin: 0; color: var(--encre-2); max-width: 640px; }
+
+/* Apparition au défilement */
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .bouton, .carte { transition: none; }
+}
+
+/* Bouton Réserver collant (mobile) */
+.sticky-cta { display: none; }
+@media (max-width: 719px) {
+  body { padding-bottom: 74px; }
+  .sticky-cta {
+    display: block;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+    background: rgba(255, 255, 255, 0.96);
+    border-top: 1px solid var(--bleu-bord);
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+    text-align: center;
+  }
+  .sticky-cta .bouton { width: 100%; padding: 14px 20px; }
+}
+
+/* Pied */
+footer { background: var(--bleu-clair); padding: 28px 0; font-size: 13px; color: var(--encre-2); }
+footer .container { display: flex; flex-wrap: wrap; gap: 6px 24px; }
+
+/* Nuages dérivants dans le ciel du hero */
+.hero { overflow: hidden; }
+.hero-inner { z-index: 2; }
+.nuage { position: absolute; background: rgba(255, 255, 255, 0.5); border-radius: 999px; filter: blur(16px); pointer-events: none; z-index: 1; }
+.nuage-1 { width: 240px; height: 60px; top: 18%; left: -280px; animation: derive 80s linear infinite; }
+.nuage-2 { width: 160px; height: 44px; top: 58%; left: -200px; animation: derive 105s linear infinite 35s; }
+@keyframes derive { to { transform: translateX(calc(100vw + 500px)); } }
+
+/* Vague au bas du hero */
+.hero .vague { position: absolute; bottom: -1px; left: 0; z-index: 1; }
+
+/* Apparition du contenu du hero au chargement */
+.hero-inner > * { opacity: 0; animation: apparition 0.9s ease forwards; }
+.hero-inner > h1 { animation-delay: 0.10s; }
+.hero-inner > .accroche { animation-delay: 0.25s; }
+.hero-inner > .bouton-grand { animation-delay: 0.40s; }
+.hero-inner > .tel { animation-delay: 0.50s; }
+.hero-inner > .etiquettes { animation-delay: 0.60s; }
+@keyframes apparition { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+
+/* Halo respirant sur les boutons de réservation */
+@keyframes respiration {
+  0%, 100% { box-shadow: 0 6px 18px rgba(58, 155, 205, 0.35), 0 0 0 0 rgba(140, 210, 245, 0.55); }
+  50% { box-shadow: 0 6px 18px rgba(58, 155, 205, 0.35), 0 0 0 16px rgba(140, 210, 245, 0); }
+}
+.bouton-grand, .sticky-cta .bouton { animation: respiration 4.5s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .nuage, .hero-inner > *, .bouton-grand, .sticky-cta .bouton { animation: none !important; opacity: 1 !important; }
+}
