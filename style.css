@@ -254,4 +254,5 @@ a.etiquette:hover, a.etiquette:focus-visible { background: #fff; transform: tran
 @media (max-width: 719px) {
   .bouton-nav { display: none; }
   .carte[id] { scroll-margin-top: 100px; }
-    }
+}
+.liens-carte a:not(.bouton) { font-family: inherit; }
