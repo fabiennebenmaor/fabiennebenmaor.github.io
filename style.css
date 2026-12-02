@@ -256,3 +256,6 @@ a.etiquette:hover, a.etiquette:focus-visible { background: #fff; transform: tran
   .carte[id] { scroll-margin-top: 100px; }
 }
 .liens-carte a:not(.bouton) { font-family: inherit; }
+.autres { margin-top: 18px; font-size: 15px; }
+.autres a { color: var(--bleu-fonce); font-weight: 600; }
+.page-hero + section .carte { margin-bottom: 16px; }
