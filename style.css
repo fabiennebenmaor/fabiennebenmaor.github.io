@@ -246,3 +246,12 @@ a.etiquette { text-decoration: none; transition: transform .15s ease, background
 a.etiquette:hover, a.etiquette:focus-visible { background: #fff; transform: translateY(-2px); }
 .carte[id] { scroll-margin-top: 90px; }
 .carte[id]:target { box-shadow: 0 0 0 3px var(--bleu-bord); }
+
+#accompagnements .carte { margin-bottom: 16px; }
+#accompagnements .carte[id] { scroll-margin-top: 110px; }
+.liens-carte { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.liens-carte a:not(.bouton) { color: var(--bleu-fonce); font-weight: 600; }
+@media (max-width: 719px) {
+  .bouton-nav { display: none; }
+  .carte[id] { scroll-margin-top: 100px; }
+    }
