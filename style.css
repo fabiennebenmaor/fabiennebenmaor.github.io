@@ -1,7 +1,6 @@
-
-/* Conseil bien-être */
-.conseil { background: linear-gradient(180deg, var(--bleu-clair) 0%, #ffffff 100%); }
-.conseil-carte {
+/* Conseil bien-être à la une */
+.conseil-vedette { background: linear-gradient(180deg, var(--bleu-clair) 0%, #ffffff 100%); }
+.conseil-vedette-carte {
   background: #fff;
   border: 1px solid var(--bleu-bord);
   border-radius: 22px;
@@ -11,20 +10,22 @@
   text-align: center;
   box-shadow: 0 14px 34px rgba(35, 119, 159, 0.14);
 }
-.conseil-carte .kicker { text-align: center; }
-.conseil-titre {
+.conseil-vedette-carte .kicker { text-align: center; }
+.conseil-vedette-titre {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 26px; line-height: 1.3;
   color: var(--encre);
   margin: 0 0 16px;
 }
-.conseil-carte p { color: var(--encre-2); margin: 0 0 14px; }
-.conseil-carte p:last-child { margin-bottom: 0; }
-.conseil-carte .bouton { margin-top: 8px; }
+.conseil-vedette-carte p { color: var(--encre-2); margin: 0 0 14px; }
+.conseil-vedette-carte p:last-child { margin-bottom: 0; }
+.conseil-vedette-carte .bouton { margin-top: 8px; }
 @media (max-width: 719px) {
-  .conseil-carte { padding: 26px 20px; }
-  .conseil-titre { font-size: 22px; }
+  .conseil-vedette-carte { padding: 26px 20px; }
+  .conseil-vedette-titre { font-size: 22px; }
 }
+
+
 /* Site cabinet Fabienne Benmaor — bleu ciel, version dynamique */
 :root {
   --bleu: #3a9bcd;
